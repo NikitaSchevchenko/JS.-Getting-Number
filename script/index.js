@@ -1,6 +1,13 @@
 'use strict'
 
 function buildExpression(n){
+    if (
+        typeof n !== "number" 
+        || Number.isNaN(n) 
+        || n < 0
+    ) {
+        return null;
+    }
     if(n==1){
         return "1"
     }
