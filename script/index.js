@@ -27,8 +27,8 @@ function buildExpression(n){
 
     const res=buildExpression(n-5);
     if (res) return "("+res+"+5)"
-    
+
     return null;
 }
 
-console.log(buildExpression(15));
+console.log(buildExpression(13));
